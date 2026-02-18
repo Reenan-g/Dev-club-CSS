@@ -1,0 +1,16 @@
+/*
+     CSS
+     = folha de estilo em CASCATA e
+      sempre vai prevaler quem vem depois
+ */
+
+
+h1 {
+
+    color: blue;
+}
+
+
+h1 {
+    color: red;
+}

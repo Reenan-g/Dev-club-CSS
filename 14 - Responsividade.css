@@ -1,0 +1,8 @@
+/* 2️⃣ Media Queries (o coração da responsividade)
+Permitem mudar o CSS conforme o tamanho da tela. */
+/* Celular */
+@media (max-width: 600px) {
+  body {
+    background: lightblue;
+  }
+ }

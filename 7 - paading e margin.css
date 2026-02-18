@@ -1,0 +1,41 @@
+.box {
+    width: 50px;
+    height: 50px;
+    background: #ff1493;
+    margin: 20px;
+    /* esterno, crece para todo os lados  */
+    padding: 50px;
+    /*interno, crece para todo os lados */
+}
+
+/*  */
+
+.box-2 {
+    width: 50px;
+    height: 50px;
+    background: #0e636e;
+    margin-top: 10px; /* vai crece para cima  */
+    margin-bottom: 10px; /* vai crece para baixo  */
+    margin-right: 10px; /* vai crece para direita  */
+    margin-left: 10px; /* vai crece para esquerda  */
+
+    padding-top: 10px;
+    padding-bottom: 10px ;
+    padding-right: 10px ;
+    padding-left: 10px ;
+}
+
+ .box-3{
+    width: 50px;
+    height: 50px;
+    background: coral ;
+    margin: 10px 50px 10px 20px;
+    padding: 10px 50px 10px 30px
+    /*       12h  15h  18h  21h */
+ }
+ 
+ /* BOX SIZING= borde-box usar quando quero que mica caixa
+  nao cresa qunado eu for colocando mais coisa
+   dentro dela, aqui mesmo podia ter usado  */
+
+   /* BOX SIZING= content-box ele faz aucontrario deixa crece tudoo */

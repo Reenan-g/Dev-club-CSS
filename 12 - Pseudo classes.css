@@ -1,0 +1,158 @@
+/* :active - quando o elemento está ativo, ou seja, está sendo pressionado 
+:visited - seleciona o link que-foi visitado
+:hover - quando o-mouse- passe em cima- do elemento
+:checked -usado-em radio-/ checkbox / select
+:disabled - elemento desabilitado / button / input 
+:enabled - elemento está habilitado      
+:focus - é aplicada-quando-um-elemento recebe foco, o-que pode ocorrer quando o usuário seleciona o elemento
+:read-only - seleciona input ou textarea que-são apenas-leitura
+:empty - elemento que-não tem-filho */
+
+
+/* :first-child -primeiro filho ex: primeira de uma ul primeiro span de uma -div 
+:first-of-type -primeiro elemento de seu tipo entre os filhos de seu elemento pai.
+:last-child -ultimo flho "
+:last-of-type -ultino elenento de seu tipo entre OS filhos de seu elemento pai 
+:not() estiliza os elementos, exceto  o que esta dentro do () 
+:nth-child() - seleciona o elemento baseado sua posição Ex:nth-child(3) 
+:nth-last-child() seleciona o lemento baseado na sua posiçao, contando de tras para frente  */
+
+
+/* :active 
+ Enquanto o elemento está sendo clicado. */
+button:active {
+  transform: scale(0.95);
+}
+
+
+/* :visited 
+ Links que já foram visitados. */
+a:visited {
+  color: purple;
+}
+
+
+/* :hover 
+ Quando o mouse passa por cima do elemento. */
+button:hover {
+  background-color: blue;
+  color: white;
+}
+
+
+/* :checked 
+Quando checkbox ou radio está marcado. */
+input:checked {
+  accent-color: red;
+}
+
+
+/* :disabled 
+Elemento desativado. */
+input:disabled {
+  background: #ccc;
+}
+
+
+/* :enabled seleciona elementos que estão habilitados, ou seja, que
+ NÃO têm o atributo disabled. */
+/* Ela é muito usada em inputs, buttons, selects e textareas. */
+input:enabled {
+  border: 2px solid green;
+  background: #eaffea;
+}
+/* 👉 Só o input ativo recebe o estilo. */
+
+
+/* :focus
+Quando o elemento recebe foco (input, textarea). */
+input:focus {
+  border: 2px solid green;
+}
+
+
+/* O que é :read-only
+Aplica estilo a elementos que têm o atributo readonly.
+✔ Dá pra selecionar
+✔ Dá pra copiar o texto
+❌ Não dá pra editar */
+input:read-only {
+  background: #f0f0f0;
+  border: 2px solid orange;
+}
+/* 👉 Só o input com readonly recebe o estilo */
+
+
+/* 🔥 Muito usado pra mensagens de erro/alerta.
+⚠️ Importante: espaços, quebras de linha ou 
+texto invisível contam como conteúdo. */
+.box:empty {
+  width: 100px;
+  height: 100px;
+  background: red;
+}
+/* 👉 Só a primeira div fica vermelha. */ 
+
+
+
+
+
+
+/* :first-child
+ Seleciona o elemento se ele for o primeiro filho do pai. */
+li:first-child { 
+  color: red;
+}
+
+
+/* :first-of-type
+Seleciona o primeiro elemento daquele tipo dentro do pai. */
+p:first-of-type {
+  color: blue;
+}
+
+
+/* :last-child
+Seleciona o elemento se ele for o último filho do pai. */
+li:last-child {
+  color: green;
+}
+
+
+/* :last-of-type
+Seleciona o último elemento daquele tipo. */
+p:last-of-type {
+  color: purple;
+}
+
+
+/* :not(oque eu não quero oque ele faça)
+Seleciona todos, menos o que você definir. */
+input:not(:disabled) {
+  border: 2px solid green;
+}
+/* 👉 Pega todos os inputs menos os desativados. */
+
+
+/* :nth-child(n)
+Seleciona filhos de acordo com a posição. */
+li:nth-child(2) {
+  color: red;
+}
+
+
+/* :nth-last-child(n)
+Conta de trás pra frente. */
+li:nth-last-child(1) {
+  color: red;
+}
+
+/* | Pseudo-classe       | Função            |
+| ------------------- | ----------------- |
+| `:first-child`      | Primeiro filho    |
+| `:first-of-type`    | Primeiro do tipo  |
+| `:last-child`       | Último filho      |
+| `:last-of-type`     | Último do tipo    |
+| `:not()`            | Excluir elementos |
+| `:nth-child()`      | Posição           |
+| `:nth-last-child()` | Posição inversa   | */

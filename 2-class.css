@@ -1,0 +1,22 @@
+ .titulo {
+    color: brown;
+    background: black;
+    font-size: 55px;
+   }
+
+   .paragrafo {
+           color: blue;
+           font-size: 20px;
+           font-weight: bolder;
+   }
+
+.botao {
+ background: purple;
+border-color: black;
+
+   }
+ 
+ .outro-botao {
+ background: purple;
+border-color: yellow;
+   }

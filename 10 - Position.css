@@ -1,0 +1,63 @@
+/* Tipos de position 
+static (padrão)
+Todo elemento começa como static. */
+div {
+  position: static;
+}
+/* 📌 Não aceita top, left, right, bottom. */
+
+/* relative 
+ Move o elemento a partir da posição original. */
+.box {
+  position: relative;
+  top: 20px;
+  left: 30px;
+}
+/* ➡️ O espaço original continua reservado. */
+
+
+/* absolute 
+ Posiciona o elemento em relação ao ancestral posicionado (relative, absolute, etc). */
+.pai {
+  position: relative;
+}
+.filho {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+/* ➡️ Sai do fluxo normal da página. */
+
+
+/* fixed 
+ Fica fixo na tela, mesmo com scroll. */
+.menu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+/* ➡️ Muito usado em menus fixos. */
+
+/*sticky 
+ Mistura relative + fixed. */
+header {
+  position: sticky;
+  top: 0;
+}
+/* ➡️ Ele rola normalmente e “gruda” ao chegar no topo. */
+
+
+/* Propriedades usadas com position 
+top
+right
+bottom
+left
+z-index */
+
+/* Exemplo: */
+.box {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  z-index: 10;
+}

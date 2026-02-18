@@ -1,0 +1,34 @@
+/* Principais pseudo-elementos */
+/* ::before */
+/* Cria conteúdo antes do conteúdo do elemento. */
+ p::before { 
+  content: "👉 ";
+  color: red;
+}
+
+/* ::after */
+/* Cria conteúdo depois do conteúdo do elemento. */
+p::after {
+  content: " ✔";
+  color: green;
+}
+
+/* ::first-letter */
+/* Estiliza a primeira letra do texto. */
+p::first-letter {
+  font-size: 40px;
+  color: blue;
+}
+
+/* ::first-line */
+/* Estiliza apenas a primeira linha do texto. */
+p::first-line {
+  font-weight: bold;
+}
+
+/* ::selection */
+/* Estiliza o texto quando o usuário seleciona com o mouse. */
+::selection {
+  background: yellow;
+  color: black;
+}
